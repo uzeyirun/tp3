@@ -17,7 +17,7 @@ export const CATEGORIE_LABELS: Record<Categorie, string> = {
   GIT: "Git",
   REUNION: "Réunion",
   CLIENT: "Client",
-  MATERIEL: "Matériel",
+  MATERIEL: "Matéril",
 };
 
 /** Indique si une valeur quelconque est une catégorie connue. */
